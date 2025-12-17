@@ -1,0 +1,25 @@
+.auth-container {
+    height: calc(100vh - 80px);
+    /* Minus navbar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top right, rgba(79, 70, 229, 0.1), transparent 40%),
+        radial-gradient(circle at bottom left, rgba(14, 165, 233, 0.05), transparent 40%);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 2.5rem;
+}
+
+.error-message {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger-color);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
